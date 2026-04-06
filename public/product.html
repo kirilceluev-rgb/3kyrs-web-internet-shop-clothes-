@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VOGUE STORE — Товар</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+<body>
+    <nav id="navbar">
+        <a class="logo" href="/">VOGUE</a>
+        <ul class="nav-links">
+            <li><a href="/">Головна</a></li>
+            <li><a href="/#catalog-section">Каталог</a></li>
+            <li><a href="/#categories-section">Категорії</a></li>
+            <li><a href="/#auth-section">Вхід</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="wish-btn-nav" onclick="openWishlist()">♡ <span class="wish-count" style="display:none">0</span></button>
+            <button class="cart-btn-nav" onclick="openCart()">🛒 <span class="cart-count" style="display:none">0</span></button>
+            <div class="burger" id="burger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="/" onclick="closeMenu()">Головна</a>
+        <a href="/#catalog-section" onclick="closeMenu()">Каталог</a>
+        <a href="/#categories-section" onclick="closeMenu()">Категорії</a>
+        <a href="/#auth-section" onclick="closeMenu()">Вхід</a>
+    </div>
+
+    <div class="product-page">
+        <button class="btn-back" id="btn-back" onclick="goBack()">← Назад</button>
+        <div id="product-content"><div class="loading">Завантаження...</div></div>
+    </div>
+
+    <footer style="background:var(--surface);border-top:1px solid var(--border);padding:32px 40px;">
+        <div class="footer-bottom">
+            <p>© 2025 VOGUE STORE. Всі права захищені.</p>
+            <a href="/" style="color:var(--muted);font-size:.75rem;text-decoration:none">← На головну</a>
+        </div>
+    </footer>
+
+    <script src="/js/product.js"></script>
+
+    <!-- CART OVERLAY -->
+    <div id="cart-overlay" style="display:none;position:fixed;inset:0;z-index:500" onclick="if(event.target===this)closeCart()">
+        <div style="position:absolute;top:0;right:0;width:420px;max-width:100vw;height:100%;background:var(--surface);border-left:1px solid var(--border);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .3s" id="cart-panel">
+            <div style="display:flex;align-items:center;justify-content:space-between;padding:24px;border-bottom:1px solid var(--border)">
+                <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem">Кошик</h3>
+                <button onclick="closeCart()" style="background:transparent;border:none;color:var(--muted);font-size:1.5rem;cursor:pointer">×</button>
+            </div>
+            <div id="cart-body" style="flex:1;overflow-y:auto;padding:0 24px"></div>
+            <div id="cart-footer" style="padding:0 24px 24px"></div>
+        </div>
+    </div>
+    <!-- WISHLIST OVERLAY -->
+    <div id="wish-overlay" style="display:none;position:fixed;inset:0;z-index:500" onclick="if(event.target===this)closeWishlist()">
+        <div style="position:absolute;top:0;right:0;width:420px;max-width:100vw;height:100%;background:var(--surface);border-left:1px solid var(--border);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .3s" id="wish-panel">
+            <div style="display:flex;align-items:center;justify-content:space-between;padding:24px;border-bottom:1px solid var(--border)">
+                <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem">Список бажань</h3>
+                <button onclick="closeWishlist()" style="background:transparent;border:none;color:var(--muted);font-size:1.5rem;cursor:pointer">×</button>
+            </div>
+            <div id="wish-body" style="flex:1;overflow-y:auto;padding:0 24px"></div>
+        </div>
+    </div>
+    <div id="toast" style="position:fixed;bottom:32px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--card);border:1px solid var(--accent);color:var(--text);padding:14px 28px;font-size:.85rem;opacity:0;transition:all .3s;z-index:600;pointer-events:none;white-space:nowrap"></div>
+
+    <script src="/js/cart.js"></script>
+</body>
+</html>

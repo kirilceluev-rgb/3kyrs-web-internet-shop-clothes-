@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VOGUE STORE — Доставка</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+<body>
+    <nav id="navbar">
+        <a class="logo" href="/">VOGUE</a>
+        <ul class="nav-links">
+            <li><a href="/">Головна</a></li>
+            <li><a href="/#catalog-section">Каталог</a></li>
+            <li><a href="/#categories-section">Категорії</a></li>
+        </ul>
+        <div class="nav-right">
+            <div class="burger" id="burger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="/">Головна</a><a href="/#catalog-section">Каталог</a>
+    </div>
+    <div style="padding:120px 40px 80px;max-width:800px">
+        <a href="/" class="btn-back">← Назад</a>
+        <div class="section-label">Інформація</div>
+        <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.5rem);font-weight:900;margin-bottom:40px">Доставка</h1>
+        <div style="display:flex;flex-direction:column;gap:24px">
+            <div style="background:var(--card);border:1px solid var(--border);padding:32px">
+                <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--accent);margin-bottom:16px">🚀 Експрес-доставка</h3>
+                <p style="color:var(--muted);line-height:1.8">Доставка протягом <strong style="color:var(--text)">1-2 робочих днів</strong> по Києву та великих містах. Вартість — 120 грн. Кур'єр зв'яжеться за 1 годину до прибуття.</p>
+            </div>
+            <div style="background:var(--card);border:1px solid var(--border);padding:32px">
+                <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--accent);margin-bottom:16px">📦 Стандартна доставка</h3>
+                <p style="color:var(--muted);line-height:1.8">Доставка по всій Україні через <strong style="color:var(--text)">Нову Пошту</strong> або <strong style="color:var(--text)">Укрпошту</strong> — 2-4 робочих дні. Вартість — 80 грн.</p>
+            </div>
+            <div style="background:var(--card);border:1px solid var(--border);padding:32px">
+                <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--accent);margin-bottom:16px">🎁 Безкоштовна доставка</h3>
+                <p style="color:var(--muted);line-height:1.8">При замовленні від <strong style="color:var(--text)">1500 грн</strong> — доставка безкоштовна по всій Україні.</p>
+            </div>
+            <div style="background:var(--card);border:1px solid var(--border);padding:32px">
+                <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--accent);margin-bottom:16px">🏪 Самовивіз</h3>
+                <p style="color:var(--muted);line-height:1.8">Шоурум: <strong style="color:var(--text)">м. Київ, вул. Хрещатик 1</strong>. Пн-Сб 10:00-20:00, Нд 11:00-18:00. Безкоштовно.</p>
+            </div>
+        </div>
+    </div>
+    <footer style="background:var(--surface);border-top:1px solid var(--border);padding:32px 40px">
+        <div class="footer-bottom">
+            <p>© 2025 VOGUE STORE. Всі права захищені.</p>
+            <a href="/" style="color:var(--muted);font-size:.75rem;text-decoration:none">← На головну</a>
+        </div>
+    </footer>
+    <script>
+const b=document.getElementById("burger"),m=document.getElementById("mobileMenu");
+if(b){b.addEventListener("click",()=>{b.classList.toggle("open");m.classList.toggle("open");})}
+    </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VOGUE STORE — FAQ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+<body>
+    <nav id="navbar">
+        <a class="logo" href="/">VOGUE</a>
+        <ul class="nav-links">
+            <li><a href="/">Головна</a></li>
+            <li><a href="/#catalog-section">Каталог</a></li>
+            <li><a href="/#categories-section">Категорії</a></li>
+        </ul>
+        <div class="nav-right">
+            <div class="burger" id="burger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="/">Головна</a><a href="/#catalog-section">Каталог</a>
+    </div>
+    <div style="padding:120px 40px 80px;max-width:800px">
+        <a href="/" class="btn-back">← Назад</a>
+        <div class="section-label">Допомога</div>
+        <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.5rem);font-weight:900;margin-bottom:40px">Часті питання</h1>
+        <div style="display:flex;flex-direction:column;gap:12px">
+            <div style="background:var(--card);border:1px solid var(--border)">
+                <div onclick="toggleFAQ(this)" style="padding:24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center">
+                    <span style="font-family:'Playfair Display',serif;font-size:1.1rem">Як зробити замовлення?</span>
+                    <span style="color:var(--accent);font-size:1.4rem;transition:transform .3s">+</span>
+                </div>
+                <div style="display:none;padding:0 24px 24px;color:var(--muted);line-height:1.8">Виберіть товар, оберіть розмір та натисніть "До кошика". Перейдіть до оформлення, вкажіть адресу та оберіть спосіб оплати.</div>
+            </div>
+            <div style="background:var(--card);border:1px solid var(--border)">
+                <div onclick="toggleFAQ(this)" style="padding:24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center">
+                    <span style="font-family:'Playfair Display',serif;font-size:1.1rem">Які способи оплати доступні?</span>
+                    <span style="color:var(--accent);font-size:1.4rem;transition:transform .3s">+</span>
+                </div>
+                <div style="display:none;padding:0 24px 24px;color:var(--muted);line-height:1.8">Visa/Mastercard онлайн, накладений платіж та банківський переказ.</div>
+            </div>
+            <div style="background:var(--card);border:1px solid var(--border)">
+                <div onclick="toggleFAQ(this)" style="padding:24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center">
+                    <span style="font-family:'Playfair Display',serif;font-size:1.1rem">Як дізнатися свій розмір?</span>
+                    <span style="color:var(--accent);font-size:1.4rem;transition:transform .3s">+</span>
+                </div>
+                <div style="display:none;padding:0 24px 24px;color:var(--muted);line-height:1.8">XS — 40-42, S — 42-44, M — 44-46, L — 46-48, XL — 48-50, XXL — 50-52.</div>
+            </div>
+            <div style="background:var(--card);border:1px solid var(--border)">
+                <div onclick="toggleFAQ(this)" style="padding:24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center">
+                    <span style="font-family:'Playfair Display',serif;font-size:1.1rem">Скільки часу займає доставка?</span>
+                    <span style="color:var(--accent);font-size:1.4rem;transition:transform .3s">+</span>
+                </div>
+                <div style="display:none;padding:0 24px 24px;color:var(--muted);line-height:1.8">Стандартна — 2-4 робочих дні. Експрес по Києву — 1-2 дні. Від 1500 грн — безкоштовно.</div>
+            </div>
+            <div style="background:var(--card);border:1px solid var(--border)">
+                <div onclick="toggleFAQ(this)" style="padding:24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center">
+                    <span style="font-family:'Playfair Display',serif;font-size:1.1rem">Чи можна обміняти товар?</span>
+                    <span style="color:var(--accent);font-size:1.4rem;transition:transform .3s">+</span>
+                </div>
+                <div style="display:none;padding:0 24px 24px;color:var(--muted);line-height:1.8">Так, протягом 30 днів. Напишіть на shop@vogue.ua з номером замовлення.</div>
+            </div>
+            <div style="background:var(--card);border:1px solid var(--border)">
+                <div onclick="toggleFAQ(this)" style="padding:24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center">
+                    <span style="font-family:'Playfair Display',serif;font-size:1.1rem">Чи є програма лояльності?</span>
+                    <span style="color:var(--accent);font-size:1.4rem;transition:transform .3s">+</span>
+                </div>
+                <div style="display:none;padding:0 24px 24px;color:var(--muted);line-height:1.8">Так! При реєстрації — 5% на перше замовлення. Silver від 5000 грн — 7%. Gold від 15000 грн — 10%.</div>
+            </div>
+        </div>
+    </div>
+    <footer style="background:var(--surface);border-top:1px solid var(--border);padding:32px 40px">
+        <div class="footer-bottom">
+            <p>© 2025 VOGUE STORE. Всі права захищені.</p>
+            <a href="/" style="color:var(--muted);font-size:.75rem;text-decoration:none">← На головну</a>
+        </div>
+    </footer>
+    <script>
+const b=document.getElementById("burger"),m=document.getElementById("mobileMenu");
+if(b){b.addEventListener("click",()=>{b.classList.toggle("open");m.classList.toggle("open");})}
+function toggleFAQ(el) {
+  const a = el.nextElementSibling;
+  const arrow = el.querySelector('span:last-child');
+  const open = a.style.display === 'block';
+  a.style.display = open ? 'none' : 'block';
+  arrow.textContent = open ? '+' : '×';
+}
+    </script>
+</body>
+</html>
