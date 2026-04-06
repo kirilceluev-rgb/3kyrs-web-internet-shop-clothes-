@@ -39,3 +39,19 @@ app.use(function(err, req, res, next) {
 });
 
 module.exports = app;
+const sequelize = require('./config/sequelize');
+const User = require('./models/User');
+const Product = require('./models/Product');
+
+User.hasMany(Product);
+Product.belongsTo(User);
+
+sequelize.sync()
+    .then(() => {
+        console.log('Sequelize синхронізовано з БД!');
+    });
+const connection = require('./config/database');
+connection.query('SELECT * FROM products', (err, results) => {
+    if (err) throw err;
+    console.log('Товари з БД:', results);
+});
